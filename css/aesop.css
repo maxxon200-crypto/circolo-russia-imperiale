@@ -533,6 +533,7 @@ main > .articolo {
   border: 1px solid var(--oro-soft);
 }
 .articolo-foto--natural img { height: auto; object-fit: contain; }
+.history-logo img { max-width: 22rem; margin-inline: auto; }
 .articolo .torna { margin-top: clamp(3rem, 6vw, 4.5rem); }
 .articolo-foto figcaption,
 .foto-colonne figcaption {

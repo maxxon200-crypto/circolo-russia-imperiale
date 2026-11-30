@@ -289,7 +289,8 @@
 
     "fond-eyebrow": { it: "La nostra storia", ru: "НАША ИСТОРИЯ" },
     "fond-title":   { it: "Milano, 16 giugno 2026", ru: "Милан, 16 июня 2026 года" },
-    "fond-p1":      { it: "In una data che la tradizione ortodossa dedica a Tutti i Santi che hanno illuminato la Terra Russa, il Circolo e nato ufficialmente a Milano, presso lo Studio Varano &amp; Partners.", ru: "После празднования Православной Церковью памяти Всех святых, в земле Русской просиявших, в Милане, в студии Varano &amp; Partners, состоялось официальное учреждение международной культурной ассоциации «Друзья Российской империи - Третий Рим»." },
+    "fond-logo-alt": { it: "Logo del Circolo Amici della Russia Imperiale - Terza Roma", ru: "Эмблема ассоциации «Друзья Российской Империи - Третий Рим»" },
+    "fond-p1":      { it: "In una data che la tradizione ortodossa dedica a Tutti i Santi che hanno illuminato la Terra Russa, il Circolo e nato ufficialmente a Milano.", ru: "После празднования Православной Церковью памяти Всех святых, в земле Русской просиявших, в Милане состоялось официальное учреждение международной культурной ассоциации «Друзья Российской империи - Третий Рим»." },
     "fond-p2":      { it: "La forma di associazione culturale, apartitica e senza scopo di lucro, ci permette oggi di portare la nostra attivita anche in sedi pubbliche, per promuovere la conoscenza della Casa Imperiale Romanov e della cultura del popolo russo.", ru: "Создание нашей независимой, неполитической и некоммерческой культурной ассоциации открывает новые возможности для осуществления просветительской, научно-культурной и общественной деятельности, направленной на изучение, сохранение и популяризацию исторического наследия Дома Романовых, культурного достояния Российской империи и духовных традиций русского народа." },
     "fond-firma":   { it: "Alla fondazione hanno preso parte il Presidente Pietro Veniamin Andreevich Stramezzi, in collegamento da Mosca, la Vicepresidente Maya Bubashvili, il Segretario e Delegato per l'Italia Antonio Imperatore, il Tesoriere Giovanni Trombetta e i Consiglieri Elena Grinko, Irina Khodossevitch, Lali Panchulidze e Oxana Senchenko.", ru: "В учредительном собрании приняли участие Президент Пьетро Вениамин Андреевич Страмецци, присоединившийся по видеосвязи из Москвы, Вице-президент Майя Бубашвили, Секретарь и представитель Ассоциации в Италии Антонио Императоре, Казначей Джованни Тромбетта, а также советники Елена Гринько, Ирина Ходосевич, Лали Панчулидзе и Оксана Сенченко." },
 
@@ -1159,7 +1160,8 @@
     "circ-partners-link": "Learn about projects and partnerships",
     "circ-torna": "Back to the home page",
     "fond-title": "Milan, 16 June 2026",
-    "fond-p1": "On a date that Orthodox tradition dedicates to All Saints who have shone forth in the Russian Land, the Circle was officially established in Milan, at the offices of Studio Varano &amp; Partners.",
+    "fond-logo-alt": "Logo of the Circle of Friends of Imperial Russia - Third Rome",
+    "fond-p1": "On a date that Orthodox tradition dedicates to All Saints who have shone forth in the Russian Land, the Circle was officially established in Milan.",
     "fond-p2": "Its form as a cultural association, non-partisan and non-profit, allows us today to carry our activity into public settings as well, in order to promote knowledge of the Imperial House of Romanov and of the culture of the Russian people.",
     "fond-firma": "The founding assembly was attended by President Pietro Veniamin Andreevich Stramezzi, joining from Moscow, Vice-President Maya Bubashvili, the Secretary and Delegate for Italy Antonio Imperatore, the Treasurer Giovanni Trombetta and the Councillors Elena Grinko, Irina Khodossevitch, Lali Panchulidze and Oxana Senchenko.",
     "ph-storia-h1": "History of the Russian Empire",
