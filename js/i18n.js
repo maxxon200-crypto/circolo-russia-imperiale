@@ -853,6 +853,14 @@
       it: "Una guida semplice e accessibile per comprendere il significato e il cammino della Grande Quaresima.",
       ru: "Простое и доступное руководство, помогающее понять смысл Великого поста и пройти его духовный путь."
     },
+    "part-p2-book-serafim-intro": {
+      it: "Padre Serafim Rose per alcuni è già un santo, per altri una figura controversa. Nel maggio 2026 la Chiesa russa all'estero ha avviato la preparazione della sua glorificazione, ma in lingua italiana su di lui c'è ancora pochissimo.",
+      ru: "Для одних отец Серафим (Роуз) уже святой, для других — спорная фигура. В мае 2026 года Русская Православная Церковь Заграницей начала подготовку к его прославлению, но на итальянском языке о нём по-прежнему очень мало материалов."
+    },
+    "part-p2-book-serafim-desc": {
+      it: "Con <em>Padre Serafim Rose. Vita, pensiero e discernimento</em> ho provato a colmare questa lacuna. Il libro ne racconta la vita, presenta le opere principali e affronta le questioni più discusse: i caselli aerei, sant'Agostino, la Genesi, l'ecumenismo. In chiusura c'è il saggio <em>Canonizzazione, memoria e discernimento ecclesiale</em>, nato proprio su questo blog.",
+      ru: "В книге <em>Padre Serafim Rose. Vita, pensiero e discernimento</em> я попытался восполнить этот пробел. В ней рассказывается о его жизни, представлены основные труды и рассматриваются наиболее обсуждаемые вопросы: воздушные мытарства, святой Августин, книга Бытия и экуменизм. В завершение помещено эссе <em>Canonizzazione, memoria e discernimento ecclesiale</em>, которое родилось именно в этом блоге."
+    },
     "part-p2-books-available": { it: "Tutti i libri sono disponibili su Amazon:", ru: "Все книги доступны на Amazon:" },
     "part-p2-books-link": { it: "I libri su Amazon", ru: "Книги на Amazon" },
     "part-p3-name": { it: "Ordine Giovannita", ru: "Орден иоаннитов" },
@@ -1413,6 +1421,8 @@
     "part-p2-book-gloria": "An invitation to rediscover the heart of Orthodox Christianity and its spiritual message for people today.",
     "part-p2-book-tichon": "The life and holiness of Saint Tikhon, Patriarch of Moscow and All Rus’.",
     "part-p2-book-quaresima": "A simple and accessible guide to understanding the meaning and journey of Great Lent.",
+    "part-p2-book-serafim-intro": "Father Seraphim Rose is already a saint to some, a controversial figure to others. In May 2026, the Russian Orthodox Church Outside Russia began preparations for his glorification, but there is still very little about him in Italian.",
+    "part-p2-book-serafim-desc": "With <em>Padre Serafim Rose. Vita, pensiero e discernimento</em>, I have tried to fill this gap. The book recounts his life, presents his main works and addresses the most debated issues: the aerial toll houses, Saint Augustine, Genesis and ecumenism. It concludes with the essay <em>Canonizzazione, memoria e discernimento ecclesiale</em>, which originated on this very blog.",
     "part-p2-books-available": "All books are available on Amazon:",
     "part-p2-books-link": "Books on Amazon",
     "part-p3-name": "Order of Saint John",
