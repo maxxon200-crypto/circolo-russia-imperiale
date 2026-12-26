@@ -234,6 +234,18 @@
         : "non accettato";
     }
 
+    /* Riepilogo anche nel campo message usato dai modelli email standard:
+       conserva tutti i campi separati e mette in evidenza i dati di spedizione. */
+    if (form.id === "form-iscrizione") {
+      dati.message = [
+        "Spedizione della tessera",
+        "Indirizzo postale: " + dati["Indirizzo postale"],
+        "Residenza (città, Provincia o Stato estero): " + dati["Residenza (città, Provincia o Stato estero)"],
+        "",
+        "Per la spedizione della tessera, indica via, numero civico, CAP e Paese."
+      ].join("\n");
+    }
+
     return dati;
   }
 

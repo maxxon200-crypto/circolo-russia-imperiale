@@ -38,6 +38,11 @@ servizi, database o cambi di destinatario. La domanda richiede tutti i campi
 tranne titoli e gradi; i campi aggiunti sono inclusi nel corpo dell'email.
 Telefono e data di nascita sono verificati nel browser; la validazione client
 non sostituisce le verifiche della Segreteria. Il PDF cartaceo è stato rimosso.
+Le email di adesione includono anche un riepilogo di indirizzo postale e
+residenza nel campo `message`, con la nota sui dati necessari alla spedizione.
+I campi separati restano presenti; il modulo Contatti mantiene il formato
+precedente. I test verificano il contenuto della richiesta intercettata:
+la ricezione e la visualizzazione in Register richiedono una verifica reale.
 La conferma dell'invio rimanda alle quote: non attesta né il pagamento né
 l'accettazione dell'adesione e non aggiunge automaticamente a gruppi o chat.
 
